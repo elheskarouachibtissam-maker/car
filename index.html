@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A cinematic Lamborghini Urus scroll experience driven by video frames."
+    />
+    <title>Lamborghini Urus | The Beast Reborn</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="loader" aria-live="polite">
+      <div class="loader-inner">
+        <span class="loader-kicker">Sant'Agata Bolognese</span>
+        <div class="loader-brand">URUS</div>
+        <div class="loader-track"><span id="loader-bar"></span></div>
+        <span id="loader-percent">0%</span>
+      </div>
+    </div>
+
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand-mark" href="#top" aria-label="Lamborghini Urus home">
+        <img src="assets/logoLamborghini.png" alt="Lamborghini" />
+      </a>
+      <nav>
+        <a href="#performance">Performance</a>
+        <a href="#design">Design</a>
+        <a href="#drive">Drive</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-standalone" aria-labelledby="hero-title">
+        <img
+          class="hero-frame"
+          src="assets/heroCarWithMotor.png"
+          alt="Red Lamborghini Urus in front of a twin-turbo V8 engine"
+        />
+        <div class="hero-vignette"></div>
+        <div class="hero-grain"></div>
+        <div class="hero-copy">
+          <div class="hero-main">
+            <span class="hero-brand">Lamborghini</span>
+            <h1 id="hero-title" class="hero-heading">Urus</h1>
+            <p class="hero-tagline">Unleash The Beast</p>
+            <p class="hero-body">
+              A super SUV that combines the soul of a supercar with the
+              versatility of an SUV. Power. Luxury. Dominance.
+            </p>
+            <a class="hero-cta" href="#performance">
+              <span>Explore Urus</span>
+              <i aria-hidden="true"></i>
+            </a>
+            <div class="hero-spec-strip" aria-label="Key Urus specifications">
+              <span>Twin-Turbo V8</span>
+              <span>AWD</span>
+              <span>305 km/h</span>
+            </div>
+          </div>
+
+          <aside class="hero-stat-rail" aria-label="Performance summary">
+            <div class="hero-stat">
+              <span class="hero-stat-icon engine-icon" aria-hidden="true"></span>
+              <strong>657 HP</strong>
+              <em>Power</em>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-icon gauge-icon" aria-hidden="true"></span>
+              <strong>3.3 s</strong>
+              <em>0-100 km/h</em>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-icon gauge-icon" aria-hidden="true"></span>
+              <strong>305 km/h</strong>
+              <em>Top Speed</em>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-icon awd-icon" aria-hidden="true"></span>
+              <strong>AWD</strong>
+              <em>All Wheel Drive</em>
+            </div>
+          </aside>
+        </div>
+        <div class="scroll-cue" aria-hidden="true">
+          <span>Scroll</span>
+          <i></i>
+        </div>
+      </section>
+
+      <div class="canvas-wrap" aria-hidden="true">
+        <canvas id="canvas"></canvas>
+        <div class="canvas-noise"></div>
+      </div>
+
+      <div id="dark-overlay"></div>
+      <div class="smoke-layer" aria-hidden="true"></div>
+      <div class="particle-field" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="speed-lines" aria-hidden="true"></div>
+
+      <div class="marquee-wrap" data-scroll-speed="-38" aria-hidden="true">
+        <div class="marquee-text">SUPER SUV / TWIN TURBO V8 / ANIMA / CARBON /</div>
+      </div>
+
+      <div id="scroll-container">
+        <section
+          class="scroll-section section-content align-left"
+          data-enter="1"
+          data-leave="13"
+          data-animation="fade-up"
+        >
+          <div class="section-inner">
+            <span class="section-label">001 / Engine Awakens</span>
+            <h2 class="section-heading">The Heart Of The Beast</h2>
+            <p class="section-body">
+              Twin-Turbo V8 engineering ignites in black space, red heat, and
+              pressure-built intent.
+            </p>
+          </div>
+        </section>
+
+        <section
+          id="performance"
+          class="scroll-section section-power split-power"
+          data-enter="12"
+          data-leave="25"
+          data-animation="scale-up"
+        >
+          <div class="power-metric">
+            <span class="stat-number" data-value="657" data-decimals="0">0</span>
+            <span class="stat-suffix">HP</span>
+          </div>
+          <div class="power-metric">
+            <span class="stat-number" data-value="850" data-decimals="0">0</span>
+            <span class="stat-suffix">Nm</span>
+          </div>
+        </section>
+
+        <section
+          class="scroll-section section-content align-right"
+          data-enter="23"
+          data-leave="35"
+          data-animation="clip-reveal"
+        >
+          <div class="section-inner">
+            <span class="section-label">003 / Transformation</span>
+            <h2 class="section-heading">Power Takes Shape</h2>
+            <p class="section-body">
+              Combustion becomes sculpture: a low, wide silhouette cut for
+              speed, control, and violence in motion.
+            </p>
+          </div>
+        </section>
+
+        <section
+          class="scroll-section section-reveal align-left"
+          data-enter="34"
+          data-leave="47"
+          data-animation="slide-left"
+        >
+          <div class="section-inner">
+            <span class="section-label">004 / Vehicle Reveal</span>
+            <h2 class="section-heading stacked">
+              <span>Lamborghini</span>
+              <span>Urus</span>
+            </h2>
+            <p class="section-body">The World's First Super SUV.</p>
+          </div>
+        </section>
+
+        <section
+          id="design"
+          class="scroll-section section-content align-right"
+          data-enter="46"
+          data-leave="58"
+          data-animation="slide-right"
+        >
+          <div class="section-inner">
+            <span class="section-label">005 / Exterior Design</span>
+            <h2 class="section-heading">Designed To Dominate</h2>
+            <p class="section-body">
+              Y-shaped light signatures, black aero geometry, forged wheels,
+              and carbon surfaces sharpen every angle.
+            </p>
+          </div>
+        </section>
+
+        <section
+          class="scroll-section section-stats"
+          data-enter="57"
+          data-leave="72"
+          data-animation="stagger-up"
+        >
+          <div class="stats-grid">
+            <div class="stat">
+              <span><b class="stat-number" data-value="657" data-decimals="0">0</b><i>HP</i></span>
+              <em>Maximum Power</em>
+            </div>
+            <div class="stat">
+              <span><b class="stat-number" data-value="850" data-decimals="0">0</b><i>Nm</i></span>
+              <em>Peak Torque</em>
+            </div>
+            <div class="stat">
+              <span><b class="stat-number" data-value="3.3" data-decimals="1">0</b><i>s</i></span>
+              <em>0-100 km/h</em>
+            </div>
+            <div class="stat">
+              <span><b class="stat-number" data-value="305" data-decimals="0">0</b><i>km/h</i></span>
+              <em>Top Speed</em>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="drive"
+          class="scroll-section section-content align-left night-run"
+          data-enter="71"
+          data-leave="84"
+          data-animation="rotate-in"
+        >
+          <div class="section-inner">
+            <span class="section-label">007 / Night Run</span>
+            <h2 class="section-heading">Unleash The Beast</h2>
+            <p class="section-body">
+              Black city, red trace, wet asphalt. The Urus turns night into a
+              launch corridor.
+            </p>
+          </div>
+        </section>
+
+        <section
+          class="scroll-section section-content align-right cockpit"
+          data-enter="83"
+          data-leave="93"
+          data-animation="fade-in"
+        >
+          <div class="section-inner">
+            <span class="section-label">008 / Interior</span>
+            <h2 class="section-heading">Crafted Around The Driver</h2>
+            <p class="section-body">
+              A command cockpit defined by tactile control, low ambient light,
+              and performance information exactly where instinct expects it.
+            </p>
+          </div>
+        </section>
+
+        <section
+          class="scroll-section final-hero"
+          data-enter="92"
+          data-leave="100"
+          data-animation="stagger-up"
+          data-persist="true"
+        >
+          <div class="final-inner">
+            <span class="section-label">009 / Final Hero</span>
+            <h2 class="final-heading">Lamborghini Urus</h2>
+            <div class="final-actions">
+              <a class="cta-button primary" href="#performance">Explore Performance</a>
+              <a class="cta-button secondary" href="#top">Book A Test Drive</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
